@@ -1,6 +1,8 @@
 #Gamma
 AND,(DOMAIN-SUFFIX,transloadit.com),(DOMAIN-KEYWORD,-hu)
 
+DOMAIN-SUFFIX,jetpacglobal.com
+
 #workbuddy
 DOMAIN-SUFFIX,workbuddy.ai
 
