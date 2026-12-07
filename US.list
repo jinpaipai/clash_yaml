@@ -1,3 +1,5 @@
+DOMAIN,encyclopedia.ushmm.org
+
 #Gamma
 AND,(DOMAIN-SUFFIX,transloadit.com),(DOMAIN-KEYWORD,-hu)
 
