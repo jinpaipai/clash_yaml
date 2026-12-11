@@ -54,10 +54,6 @@ DOMAIN,release-assets.githubusercontent.com
 #   AI模型
 DOMAIN-SUFFIX,r2.cloudflarestorage.com
 
-# 谷歌应用商店
-DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-DOMAIN-SUFFIX,services.googleapis.cn
-
 #   PikPak
 DOMAIN-SUFFIX,mypikpak.com
 DOMAIN-SUFFIX,pikpak.me
