@@ -29,10 +29,6 @@ DOMAIN-SUFFIX,bestcf.top
 DOMAIN-SUFFIX,idsduf.com
 DOMAIN-SUFFIX,whtjdasha.com
 
-# E5脚本
-DOMAIN,login.microsoftonline.com
-DOMAIN,graph.microsoft.com
-
 # 虚拟visa卡
 DOMAIN-SUFFIX,fomepay.com
 
