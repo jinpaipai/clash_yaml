@@ -30,7 +30,6 @@ DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,binancecnt.com
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,bnbstatic.com
-DOMAIN-SUFFIX,bscscan.com
 DOMAIN-SUFFIX,bnappzh.co
 DOMAIN-SUFFIX,bnappzh.com
 DOMAIN-SUFFIX,bnappzh.mobi
@@ -50,7 +49,6 @@ DOMAIN-SUFFIX,binancezh.pro
 DOMAIN-SUFFIX,binancezh.sh
 DOMAIN-SUFFIX,binancezh.top
 PROCESS-NAME,Binance.exe
-DOMAIN-KEYWORD,binance
 
 # OKX
 DOMAIN-SUFFIX,okx.com
@@ -63,7 +61,6 @@ DOMAIN-SUFFIX,okx.ac
 DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
 PROCESS-NAME,OKX.exe
-DOMAIN-KEYWORD,okx
 
 # Bybit
 DOMAIN-SUFFIX,bybit.com
@@ -220,7 +217,8 @@ DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,megaeth.com
 
 # Base
-DOMAIN-SUFFIX;base.org
+DOMAIN-SUFFIX,base.org
+DOMAIN-SUFFIX,base.app
 
 # CoinGecko
 DOMAIN-SUFFIX,coingecko.com
