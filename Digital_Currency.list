@@ -3,7 +3,6 @@ DOMAIN,d2p7qknqur0nu9.cloudfront.net
 DOMAIN,d1w1p0smpsoh5j.cloudfront.net
 
 
-
 # Bitget
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitget.cloud
@@ -11,8 +10,10 @@ DOMAIN-SUFFIX,bitget.fit
 DOMAIN-SUFFIX,bitget.site
 DOMAIN-SUFFIX,bitgetapp.com
 
+
 # Neverless
 DOMAIN-SUFFIX,neverless.com
+
 
 # Binance 币安
 DOMAIN-SUFFIX,binance.com
@@ -50,6 +51,7 @@ DOMAIN-SUFFIX,binancezh.sh
 DOMAIN-SUFFIX,binancezh.top
 PROCESS-NAME,Binance.exe
 
+
 # OKX
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okex.com
@@ -61,6 +63,7 @@ DOMAIN-SUFFIX,okx.ac
 DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
 PROCESS-NAME,OKX.exe
+
 
 # Bybit
 DOMAIN-SUFFIX,bybit.com
@@ -77,6 +80,7 @@ DOMAIN-SUFFIX,byd3c3.com
 DOMAIN-SUFFIX,bymj.io
 PROCESS-NAME,com.bybit.app
 
+
 # Gate.io
 DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,gate.com
@@ -92,15 +96,18 @@ DOMAIN-SUFFIX,gate.tv
 DOMAIN-SUFFIX,gateio.live
 DOMAIN-SUFFIX,gateio.services
 
+
 # MEXC
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mexc.fm
 DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexcsensors.com
 
+
 # KuCoin
 DOMAIN-SUFFIX,kucoin.com
 DOMAIN-SUFFIX,kucoin.plus
+
 
 # HTX（原 Huobi）
 DOMAIN-SUFFIX,htx.com
@@ -112,45 +119,58 @@ DOMAIN-SUFFIX,huobiasia.vip
 DOMAIN-SUFFIX,huobigroup.com
 DOMAIN-SUFFIX,huobitoken.com
 
+
 # BingX
 DOMAIN-SUFFIX,bingx.com
+
 
 # Coinbase
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coinbasecdn.net
 
+
 # Crypto.com
 DOMAIN-SUFFIX,crypto.com
 DOMAIN-SUFFIX,cwallet.com
 
+
 # Bitfinex
 DOMAIN-SUFFIX,bitfinex.com
+
 
 # Kraken
 DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kraken.onl
 DOMAIN,kraken.zendesk.com
 
+
 # Bitstamp
 DOMAIN-SUFFIX,bitstamp.net
+
 
 # Gemini
 DOMAIN-SUFFIX,gemini.com
 
+
 # Deribit
 DOMAIN-SUFFIX,deribit.com
+
 
 # LBank
 DOMAIN-SUFFIX,lbank.com
 
+
 # XT.com
 DOMAIN-SUFFIX,xt.com
+
 
 # Bitrue
 DOMAIN-SUFFIX,bitrue.com
 
+
 # WEEX
 DOMAIN-SUFFIX,weex.com
+
 
 # HashKey
 DOMAIN-SUFFIX,hashkey.com
