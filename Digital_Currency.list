@@ -132,6 +132,7 @@ DOMAIN-SUFFIX,bitfinex.com
 # Kraken
 DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kraken.onl
+DOMAIN,kraken.zendesk.com
 
 # Bitstamp
 DOMAIN-SUFFIX,bitstamp.net
