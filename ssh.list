@@ -22,9 +22,11 @@ AND,(DOMAIN,api_jp.888495.xyz),(DST-PORT,26589)
 AND,(DOMAIN,api_tr.888495.xyz),(DST-PORT,22)
 #TW
 AND,(DOMAIN,api_tw.888495.xyz),(DST-PORT,22)
-#
+#lIGHT
 AND,(DOMAIN,www2.jinpaipai.top),(DST-PORT,35214)
-
+#Azure
+AND,(DOMAIN,api_azure2.888495.xyz),(DST-PORT,32145)
+AND,(DOMAIN,api_azure1.888495.xyz),(DST-PORT,24521)
 
 #Debian-frp
 AND,(DOMAIN,ssh.jinpaipai.top),(DST-PORT,57892)
