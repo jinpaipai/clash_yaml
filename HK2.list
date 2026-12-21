@@ -30,6 +30,14 @@ AND,(DOMAIN,api_tr.888495.xyz),(DST-PORT,35697)
 #HKL
 AND,(DOMAIN,www2.jinpaipai.top),(DST-PORT,24422)
 AND,(DOMAIN,www2.jinpaipai.top),(DST-PORT,15421)
+#HK-Azure
+AND,(DOMAIN,api_azure1.888495.xyz),(DST-PORT,25689)
+AND,(DOMAIN,api_azure1.888495.xyz),(DST-PORT,22116)
+#ZA
+AND,(DOMAIN,api_azure2.888495.xyz),(DST-PORT,25689)
+AND,(DOMAIN,api_azure2.888495.xyz),(DST-PORT,28569)
+
+
 
 DOMAIN,4kwallpapers.com
 DOMAIN-SUFFIX,mediation.unity3d.com
