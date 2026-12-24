@@ -20,6 +20,7 @@ DOMAIN,pop-mail.outlook.com
 DOMAIN,imap.hotmail.com
 DOMAIN,smtp.live.com
 DOMAIN,outlook.live.com
+DOMAIN,outlook.com
 
 # Yahoo Mail
 DOMAIN,imap.mail.yahoo.com
