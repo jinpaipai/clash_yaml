@@ -59,7 +59,7 @@ DOMAIN-SUFFIX,maoyanplay.top
 DOMAIN-SUFFIX,rrcdnbf1.com
 DOMAIN-SUFFIX,lfthirtytwo.com
 DOMAIN,p16-lp-sg.ibyteimg.com
-
+DOMAIN-SUFFIX,douyinbit.top
 
 
 AND,(DOMAIN-SUFFIX,akamaized.net),(DOMAIN-KEYWORD,-default)
