@@ -1,6 +1,6 @@
-DOMAIN,outlook.live.com
-DOMAIN,outlook.office365.com
-DOMAIN,outlook.office365.com
+#DOMAIN,outlook.live.com
+#DOMAIN,outlook.office365.com
+#DOMAIN,outlook.office365.com
 
 #银行软件
 PROCESS-NAME,com.android.bankabc
