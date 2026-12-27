@@ -10,15 +10,8 @@ DOMAIN,pop.googlemail.com
 
 # Outlook / Hotmail / Microsoft 365
 DOMAIN,outlook.office365.com
-DOMAIN,smtp.office365.com
-DOMAIN,pop.office365.com
-DOMAIN,imap-mail.outlook.com
 DOMAIN,smtp-mail.outlook.com
-DOMAIN,pop-mail.outlook.com
-DOMAIN,imap.hotmail.com
-DOMAIN,smtp.live.com
-DOMAIN,outlook.live.com
-DOMAIN,outlook.com
+DOMAIN,autodiscover-s.outlook.com
 
 # Yahoo Mail
 DOMAIN,imap.mail.yahoo.com
