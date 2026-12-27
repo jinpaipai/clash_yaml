@@ -14,6 +14,7 @@ DOMAIN,outlook.office365.com
 DOMAIN,smtp-mail.outlook.com
 DOMAIN,autodiscover-s.outlook.com
 DOMAIN,outlook.com
+DOMAIN,autodiscover.outlook.com
 
 # Yahoo Mail
 DOMAIN,imap.mail.yahoo.com
