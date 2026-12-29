@@ -9,6 +9,7 @@ AND,(DOMAIN,e5.jinpaipai.top),(DST-PORT,443)
 AND,(DOMAIN,database.jinpaipai.top),(DST-PORT,443)
 AND,(DOMAIN,image.jinpaipai.qzz.io),(DST-PORT,443)
 AND,(DOMAIN,syncthing_alist.jinpaipai.top),(DST-PORT,443)
+AND,(DOMAIN,videogametrackarr.jinpaipai.top),(DST-PORT,443)
 
 
 #HK
