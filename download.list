@@ -1,3 +1,5 @@
+AND,(DOMAIN,us.paipaijin.dpdns.org),(DST-PORT,7000)
+
 DOMAIN,download.winomail.app
 DOMAIN,m1.locmodel.com
 DOMAIN,production.cloudfront.docker.com
